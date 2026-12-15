@@ -1,6 +1,6 @@
 {
-  "version": 46,
-  "updated": "2026-12-11",
+  "version": 47,
+  "updated": "2026-12-15",
   "fuentes": [
     "Superfinanciera (datos.gov.co)",
     "Banco de la República (SDMX)",
@@ -22,76 +22,80 @@
       "prev": 19.51
     },
     {
+      "entidad": "La Hipotecaria",
+      "producto": "CDT 360 días",
+      "tipo": "cdt",
+      "rate": 13.5
+    },
+    {
       "entidad": "\"KOA CF\"",
       "producto": "CDT 360 días",
       "tipo": "cdt",
-      "rate": 13.42
+      "rate": 13.36,
+      "prev": 13.42
     },
     {
       "entidad": "Banco Pichincha S.A.",
       "producto": "CDT 360 días",
       "tipo": "cdt",
-      "rate": 13.36
+      "rate": 13.32,
+      "prev": 13.36
     },
     {
       "entidad": "Tuya",
       "producto": "CDT 360 días",
       "tipo": "cdt",
-      "rate": 13.32
+      "rate": 13.31,
+      "prev": 13.32
+    },
+    {
+      "entidad": "Bancamía S.A.",
+      "producto": "CDT 360 días",
+      "tipo": "cdt",
+      "rate": 13.1
+    },
+    {
+      "entidad": "Corficolombiana S.A.",
+      "producto": "CDT 360 días",
+      "tipo": "cdt",
+      "rate": 13.1
     },
     {
       "entidad": "Credifamilia",
       "producto": "CDT 360 días",
       "tipo": "cdt",
-      "rate": 13.19
-    },
-    {
-      "entidad": "BANCO CONTACTAR S.A.",
-      "producto": "CDT 360 días",
-      "tipo": "cdt",
-      "rate": 13.17
-    },
-    {
-      "entidad": "Crezcamos",
-      "producto": "CDT 360 días",
-      "tipo": "cdt",
-      "rate": 13.04
-    },
-    {
-      "entidad": "Banco W S.A.",
-      "producto": "CDT 360 días",
-      "tipo": "cdt",
-      "rate": 13.03
-    },
-    {
-      "entidad": "Lulo Bank S.A.",
-      "producto": "CDT 360 días",
-      "tipo": "cdt",
-      "rate": 13
-    },
-    {
-      "entidad": "Mibanco S.A.",
-      "producto": "CDT 180 días",
-      "tipo": "cdt",
-      "rate": 12.72
-    },
-    {
-      "entidad": "BANCO CONTACTAR S.A.",
-      "producto": "CDT 180 días",
-      "tipo": "cdt",
-      "rate": 12.68
-    },
-    {
-      "entidad": "Banco Serfinanza S.A.",
-      "producto": "CDT 180 días",
-      "tipo": "cdt",
-      "rate": 12.65
+      "rate": 13.04,
+      "prev": 13.19
     },
     {
       "entidad": "Banco de Occidente",
+      "producto": "CDT 360 días",
+      "tipo": "cdt",
+      "rate": 13.02
+    },
+    {
+      "entidad": "Tuya",
       "producto": "CDT 180 días",
       "tipo": "cdt",
-      "rate": 12.39
+      "rate": 12.74
+    },
+    {
+      "entidad": "Credifamilia",
+      "producto": "CDT 180 días",
+      "tipo": "cdt",
+      "rate": 12.56
+    },
+    {
+      "entidad": "Itaú; Banco Itaú.",
+      "producto": "CDT 180 días",
+      "tipo": "cdt",
+      "rate": 12.55
+    },
+    {
+      "entidad": "La Hipotecaria",
+      "producto": "CDT 180 días",
+      "tipo": "cdt",
+      "rate": 12.5
     },
     {
       "entidad": "Banco AV Villas",
