@@ -1,6 +1,6 @@
 {
-  "version": 48,
-  "updated": "2026-12-17",
+  "version": 49,
+  "updated": "2026-12-21",
   "fuentes": [
     "Superfinanciera (datos.gov.co)",
     "Banco de la República (SDMX)",
@@ -22,81 +22,28 @@
       "prev": 19.51
     },
     {
-      "entidad": "Findeter",
+      "entidad": "Banco W S.A.",
       "producto": "CDT 360 días",
       "tipo": "cdt",
-      "rate": 13.44
+      "rate": 12.87
     },
     {
-      "entidad": "Banco Pichincha S.A.",
+      "entidad": "Cooperativa Financiera JFK",
       "producto": "CDT 360 días",
       "tipo": "cdt",
-      "rate": 13.41,
-      "prev": 13.32
+      "rate": 12.05
     },
     {
-      "entidad": "\"KOA CF\"",
-      "producto": "CDT 360 días",
-      "tipo": "cdt",
-      "rate": 13.37,
-      "prev": 13.36
-    },
-    {
-      "entidad": "Banco de Bogotá S.A.",
-      "producto": "CDT 360 días",
-      "tipo": "cdt",
-      "rate": 13.37
-    },
-    {
-      "entidad": "Finandina Bic o Banco Finandina Bic o Finandina.",
-      "producto": "CDT 360 días",
-      "tipo": "cdt",
-      "rate": 13.34
-    },
-    {
-      "entidad": "Tuya",
-      "producto": "CDT 360 días",
-      "tipo": "cdt",
-      "rate": 13.33,
-      "prev": 13.31
-    },
-    {
-      "entidad": "Mibanco S.A.",
-      "producto": "CDT 360 días",
-      "tipo": "cdt",
-      "rate": 13.29
-    },
-    {
-      "entidad": "Credifamilia",
-      "producto": "CDT 360 días",
-      "tipo": "cdt",
-      "rate": 13.2,
-      "prev": 13.04
-    },
-    {
-      "entidad": "Tuya",
+      "entidad": "Banco W S.A.",
       "producto": "CDT 180 días",
       "tipo": "cdt",
-      "rate": 12.72,
-      "prev": 12.74
+      "rate": 11.78
     },
     {
-      "entidad": "BANCO CONTACTAR S.A.",
+      "entidad": "Cooperativa Financiera JFK",
       "producto": "CDT 180 días",
       "tipo": "cdt",
-      "rate": 12.51
-    },
-    {
-      "entidad": "Crezcamos",
-      "producto": "CDT 180 días",
-      "tipo": "cdt",
-      "rate": 12.31
-    },
-    {
-      "entidad": "Mibanco S.A.",
-      "producto": "CDT 180 días",
-      "tipo": "cdt",
-      "rate": 12.2
+      "rate": 10.5
     },
     {
       "entidad": "Banco AV Villas",
