@@ -1,6 +1,6 @@
 {
-  "version": 51,
-  "updated": "2026-12-28",
+  "version": 52,
+  "updated": "2026-12-31",
   "fuentes": [
     "Superfinanciera (datos.gov.co)",
     "Banco de la República (SDMX)",
@@ -22,28 +22,76 @@
       "prev": 19.51
     },
     {
-      "entidad": "BBVA Colombia",
+      "entidad": "BANCO CONTACTAR S.A.",
       "producto": "CDT 360 días",
       "tipo": "cdt",
-      "rate": 12.25
+      "rate": 13.76
     },
     {
-      "entidad": "Cooperativa Financiera JFK",
+      "entidad": "Banco Pichincha S.A.",
       "producto": "CDT 360 días",
       "tipo": "cdt",
-      "rate": 11.74
+      "rate": 13.34
     },
     {
-      "entidad": "BBVA Colombia",
-      "producto": "CDT 180 días",
+      "entidad": "\"KOA CF\"",
+      "producto": "CDT 360 días",
       "tipo": "cdt",
-      "rate": 11.64
+      "rate": 13.29
     },
     {
-      "entidad": "Cooperativa Financiera JFK",
+      "entidad": "Mibanco S.A.",
+      "producto": "CDT 360 días",
+      "tipo": "cdt",
+      "rate": 13.28
+    },
+    {
+      "entidad": "Credifamilia",
+      "producto": "CDT 360 días",
+      "tipo": "cdt",
+      "rate": 13.23
+    },
+    {
+      "entidad": "Banco Credifinanciera S.A.",
+      "producto": "CDT 360 días",
+      "tipo": "cdt",
+      "rate": 13.2
+    },
+    {
+      "entidad": "Itaú; Banco Itaú.",
+      "producto": "CDT 360 días",
+      "tipo": "cdt",
+      "rate": 13.19
+    },
+    {
+      "entidad": "Bancamía S.A.",
+      "producto": "CDT 360 días",
+      "tipo": "cdt",
+      "rate": 13.11
+    },
+    {
+      "entidad": "La Hipotecaria",
       "producto": "CDT 180 días",
       "tipo": "cdt",
-      "rate": 10.24
+      "rate": 13
+    },
+    {
+      "entidad": "Mibanco S.A.",
+      "producto": "CDT 180 días",
+      "tipo": "cdt",
+      "rate": 12.63
+    },
+    {
+      "entidad": "Itaú; Banco Itaú.",
+      "producto": "CDT 180 días",
+      "tipo": "cdt",
+      "rate": 12.53
+    },
+    {
+      "entidad": "Banco Mundo Mujer S.A.",
+      "producto": "CDT 180 días",
+      "tipo": "cdt",
+      "rate": 12.49
     },
     {
       "entidad": "Banco AV Villas",
